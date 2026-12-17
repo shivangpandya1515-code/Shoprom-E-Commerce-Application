@@ -1,0 +1,323 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/* =================================
+   COLLECTION SECTION
+================================= */
+
+.collection-section {
+  width: 100%;
+  padding: 14px 0 50px;
+  background: #fff;
+
+  font-family: 'Montserrat', sans-serif;
+  color: #111;
+}
+
+.collection-container {
+  width: calc(100% - 40px);
+  max-width: 1458px;
+  margin: 0 auto;
+}
+
+
+/* =================================
+   COLLECTION GRID
+================================= */
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  column-gap: 46px;
+  row-gap: 38px;
+}
+
+
+/* =================================
+   COLLECTION CARD
+================================= */
+
+.collection-card {
+  width: 100%;
+  min-width: 0;
+
+  display: grid;
+  grid-template-columns: minmax(0, 303px) minmax(0, 1fr);
+  column-gap: 54px;
+
+  align-items: start;
+}
+
+
+/* =================================
+   COLLECTION IMAGE
+================================= */
+
+.collection-img-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+
+  display: block;
+  overflow: hidden;
+
+  background: #f5f5f5;
+}
+
+.collection-img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.4s ease;
+}
+
+.collection-img-wrap:hover .collection-img {
+  transform: scale(1.04);
+}
+
+
+/* =================================
+   COLLECTION BODY
+================================= */
+
+.collection-body {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+
+/* =================================
+   CATEGORY LIST
+================================= */
+
+.collection-list {
+  width: 100%;
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.collection-list li {
+  margin: 0 0 8px;
+  padding: 0;
+}
+
+.collection-list li a {
+  display: inline-block;
+
+  color: #111;
+  text-decoration: none;
+
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.45;
+
+  transition: color 0.3s ease;
+}
+
+.collection-list li a:hover {
+  color: #70baf0;
+}
+
+
+/* =================================
+   SEE ALL LINK
+================================= */
+
+.collection-see-all {
+  display: inline-block;
+
+  margin-top: 20px;
+
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+  font-size: 19px;
+  font-weight: 400;
+
+  transition: color 0.3s ease;
+}
+
+.collection-see-all:hover {
+  color: #70baf0;
+}
+
+
+/* =================================
+   BOTTOM BUTTON
+================================= */
+
+.collection-bottom {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 55px;
+}
+
+.collection-btn {
+  min-width: 210px;
+  height: 52px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 0 25px;
+
+  background: #70baf0;
+  border: none;
+  border-radius: 3px;
+
+  color: #fff;
+  text-decoration: none;
+
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+
+  transition: background 0.3s ease;
+}
+
+.collection-btn:hover {
+  background: #4aa3e8;
+  color: #fff;
+}
+
+
+/* =================================
+   LAPTOP RESPONSIVE
+================================= */
+
+@media (max-width: 1500px) {
+
+  .collection-container {
+    max-width: 1200px;
+  }
+
+  .collection-grid {
+    column-gap: 35px;
+  }
+
+  .collection-card {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+    column-gap: 25px;
+  }
+
+  .collection-list li a {
+    font-size: 16px;
+  }
+
+  .collection-see-all {
+    font-size: 16px;
+  }
+
+}
+
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 991px) {
+
+  .collection-container {
+    width: calc(100% - 40px);
+  }
+
+  .collection-grid {
+    grid-template-columns: 1fr;
+    row-gap: 35px;
+  }
+
+  .collection-card {
+    grid-template-columns: minmax(0, 303px) minmax(0, 1fr);
+    column-gap: 35px;
+  }
+
+  .collection-list li a {
+    font-size: 18px;
+  }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 576px) {
+
+  .collection-section {
+    padding-top: 20px;
+    padding-bottom: 35px;
+  }
+
+  .collection-container {
+    width: calc(100% - 30px);
+  }
+
+  .collection-grid {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+  }
+
+  .collection-card {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 16px;
+  }
+
+  .collection-img-wrap {
+    aspect-ratio: 1 / 1;
+  }
+
+  .collection-list li {
+    margin-bottom: 5px;
+  }
+
+  .collection-list li a {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .collection-see-all {
+    font-size: 13px;
+    margin-top: 12px;
+  }
+
+  .collection-bottom {
+    margin-top: 35px;
+  }
+
+}
+
+
+/* =================================
+   EXTRA SMALL MOBILE
+================================= */
+
+@media (max-width: 380px) {
+
+  .collection-card {
+    column-gap: 12px;
+  }
+
+  .collection-list li a {
+    font-size: 11px;
+  }
+
+  .collection-see-all {
+    font-size: 12px;
+  }
+
+}

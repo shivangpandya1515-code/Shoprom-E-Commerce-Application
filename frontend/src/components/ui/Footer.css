@@ -1,0 +1,155 @@
+.footer-section {
+  width: 100%;
+  padding: 0 2.7%;
+  background: #fff;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+}
+
+/* Footer Content */
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.1fr 1.1fr 1.1fr 1fr;
+  gap: 65px;
+  padding: 60px 0 90px;
+}
+
+/* Footer Columns */
+
+.footer-column h4 {
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  color: #222;
+  margin-bottom: 22px;
+}
+
+.footer-column p {
+  max-width: 310px;
+  font-size: 13px;
+  line-height: 1.67;
+  color: #333;
+  margin: 0;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #70baf0;
+}
+
+/* Copyright */
+
+.footer-copyright {
+  width: 100%;
+  min-height: 53px;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-copyright p {
+  color: #222;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Back To Top */
+
+.footer-back-top {
+  position: fixed;
+  right: 3.5%;
+  bottom: 30px;
+  width: 57px;
+  height: 57px;
+  border: none;
+  border-radius: 50%;
+  background: #b0dcf7;
+  color: #fff;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 100;
+  transition: 0.3s;
+}
+
+.footer-back-top:hover {
+  background: #70baf0;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px;
+    padding: 50px 20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+  .footer-section {
+    padding: 0 12px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 18px;
+    padding: 40px 5px;
+  }
+
+  .footer-column h4 {
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+  }
+
+  .footer-column p {
+    font-size: 11px;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 10px;
+  }
+
+  .footer-column ul li a {
+    font-size: 11px;
+  }
+
+  .footer-copyright {
+    min-height: 48px;
+  }
+
+  .footer-copyright p {
+    font-size: 11px;
+  }
+
+  .footer-back-top {
+    width: 43px;
+    height: 43px;
+    right: 18px;
+    bottom: 20px;
+  }
+}

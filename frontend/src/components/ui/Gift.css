@@ -1,0 +1,160 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+
+.gift-section {
+  --accent: #6cb8f2;
+  --ink: #111;
+
+  font-family: "Montserrat", system-ui, sans-serif;
+  color: var(--ink);
+}
+
+/* Heading with a dot on each side */
+.gift-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin: 0 0 2.4rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.gift-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* Desktop mosaic: two tiles on top, one wide tile below, one tall tile on the right */
+.gift-grid {
+  display: grid;
+  gap: 25px 24px;
+  grid-template-columns: 427fr 315fr 541fr;
+  grid-template-areas:
+    "beauty summer baby"
+    "tech   tech   baby";
+  max-width: 1333px;
+  margin-inline: auto;
+}
+
+.gift-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.gift-beauty { grid-area: beauty; }
+.gift-summer { grid-area: summer; }
+.gift-tech   { grid-area: tech; }
+.gift-baby   { grid-area: baby; }
+
+/* Each tile keeps the proportions of the design */
+.gift-media {
+  position: relative;
+  display: block;
+  flex: 1 1 auto;
+  overflow: hidden;
+  background: #efefef;
+}
+
+.gift-beauty .gift-media { aspect-ratio: 427 / 315; }
+.gift-summer .gift-media { aspect-ratio: 315 / 315; }
+.gift-tech .gift-media   { aspect-ratio: 767 / 315; }
+
+.gift-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gift-card:hover .gift-img,
+.gift-card:focus-visible .gift-img {
+  transform: scale(1.04);
+}
+
+/* White label box on the bottom edge of the image */
+.gift-label {
+  position: absolute;
+  left: var(--inset, 10%);
+  right: var(--inset, 10%);
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  height: 59px;
+  padding-inline: 0.75rem;
+  background: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  transition: color 0.15s ease;
+}
+
+.gift-card:hover .gift-label,
+.gift-card:focus-visible .gift-label {
+  color: var(--accent);
+}
+
+/* Tall tile: caption below the photo */
+.gift-baby .gift-media {
+  min-height: 320px;
+}
+
+.gift-caption {
+  padding: 1.15rem 0 0.4rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  transition: color 0.15s ease;
+}
+
+.gift-card:hover .gift-caption,
+.gift-card:focus-visible .gift-caption {
+  color: var(--accent);
+}
+
+/* Tablet: two small tiles side by side, then the wide one, then the tall one */
+@media (max-width: 991.98px) {
+  .gift-grid {
+    grid-template-columns: 427fr 315fr;
+    grid-template-areas:
+      "beauty summer"
+      "tech   tech"
+      "baby   baby";
+  }
+  .gift-baby .gift-media {
+    aspect-ratio: 541 / 591;
+    flex: none;
+    max-width: 541px;
+    width: 100%;
+    margin-inline: auto;
+  }
+  .gift-baby {
+    align-items: center;
+  }
+}
+
+/* Phone: single column */
+@media (max-width: 575.98px) {
+  .gift-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas: "beauty" "summer" "tech" "baby";
+  }
+  .gift-label {
+    font-size: 0.9rem;
+    height: 52px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gift-img {
+    transition: none;
+  }
+}
