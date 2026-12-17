@@ -634,7 +634,7 @@ Make sure `app.use(cors())` is in `server.js` before the routes, and that the ba
 
 Explore the complete source code of the **Shoprom E-Commerce Store**.
 
-<a href="YOUR_GITHUB_REPOSITORY_LINK" target="_blank">
+<a href="https://github.com/shivangpandya1515-code/Shoprom-E-Commerce-Application.git" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/>
 </a>
 
