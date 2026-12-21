@@ -252,6 +252,9 @@ app.get("/profile", auth, async (req, res) => {
     }
 }); 
 
-app.listen(process.env.PORT, () => {
-    console.log("Server Running");
-})
+app.get("/", (req, res) => res.send("Shoprom API is running"));
+
+const PORT = process.env.PORT;
+app.listen(PORT, () => {
+  console.log("Server Running on port " + PORT);
+});
